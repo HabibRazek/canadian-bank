@@ -1,0 +1,52 @@
+{
+  "users": [
+    {
+      "id": "BMO-78A45B91",
+      "personalInfo": {
+        "fullName": "Med Amine Ben Miled",
+        "dateOfBirth": "1985-08-22",
+        "sin": "123 456 789",
+        "clientNumber": "BMO-78A45B91"
+      },
+      "contactInfo": {
+        "email": "m.benmiled@gmail.com",
+        "phone": "+1 (438) 555-0142",
+        "address": {
+          "street": "852 Rue Maple",
+          "city": "Montréal",
+          "province": "QC",
+          "postalCode": "H3A 0G4"
+        }
+      },
+      "accountInfo": {
+        "bankName": "Bank of Montreal (BMO)",
+        "branchNumber": "54897",
+        "institutionNumber": "001",
+        "accountNumber": "0987654321",
+        "balance": 800.00,
+        "currency": "CAD"
+      },
+      "credentials": {
+        "username": "m.benmiled.157",
+        "password": "Power2001#!@"
+      },
+      "cardDetails": {
+        "cardType": "Debit Mastercard",
+        "cardholderName": "M A BEN MILED",
+        "cardNumber": "5500 1234 5678 9000",
+        "expiryDate": "08/28",
+        "cvv": "043"
+      },
+      "transactions": [
+        {
+          "id": "TXN-001",
+          "date": "2025-01-07",
+          "type": "deposit",
+          "amount": 800.00,
+          "description": "Initial Deposit",
+          "balance": 800.00
+        }
+      ]
+    }
+  ]
+}
